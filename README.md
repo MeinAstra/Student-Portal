@@ -3,6 +3,8 @@
 A full-stack student portal prototype built as an independent high-school
 software engineering project.
 
+<img width="1280" height="681" alt="image" src="https://github.com/user-attachments/assets/e7fb262b-3a9a-4ea8-8bf7-ddcd71fa79af" />
+
 > **Disclaimer**
 > This project is not affiliated with or endorsed by any school or educational
 > institution. All people, accounts, records, announcements, schedules, and
@@ -49,7 +51,8 @@ For me, the most important result is not that the portal became “finished” i
 - Rate limiting
 - Health/readiness endpoints
 - Demo/seed data for local review
-
+  
+<img width="1280" height="680" alt="Screenshot 2026-12-02 at 09 43 51" src="https://github.com/user-attachments/assets/85cfdff3-495f-453e-a8fd-4bf7c4cd2fbf" />
 ## Tech Stack
 
 - TypeScript
